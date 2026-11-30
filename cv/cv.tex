@@ -1,0 +1,273 @@
+\documentclass[10pt, letterpaper]{article}
+
+\usepackage[
+    ignoreheadfoot,
+    top=1.55cm,
+    bottom=1.55cm,
+    left=1.7cm,
+    right=1.7cm,
+    footskip=0.8cm
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0,0,0}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Abubakar Khan Lodhi - Full Stack Developer CV},
+    pdfauthor={Abubakar Khan Lodhi},
+    pdfcreator={LaTeX},
+    colorlinks=true,
+    urlcolor=primaryColor,
+    pageanchor=false
+]{hyperref}
+\usepackage{bookmark}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{needspace}
+\usepackage{iftex}
+
+% Keep the generated PDF machine-readable and ATS parsable.
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+% Charter font. XeLaTeX/Tectonic also needs T1 encoding to use it (pdfLaTeX sets it above).
+\ifPDFTeX\else
+    \usepackage[T1]{fontenc}
+\fi
+\usepackage{charter}
+
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0.15cm}
+\pagenumbering{gobble}
+\urlstyle{same}
+
+\titleformat{\section}{\needspace{3\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing{\section}{-1pt}{0.22cm}{0.14cm}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.07cm,
+        parsep=0.04cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0.00001cm}{0.00001cm}
+}{
+    \end{adjustwidth}
+}
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 5.2cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.25}
+}{
+    \par\kern\topsep
+}
+
+\let\hrefWithoutArrow\href
+
+\begin{document}
+    \newcommand{\AND}{\unskip\cleaders\copy\ANDbox\hskip\wd\ANDbox\ignorespaces}
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{25pt}{25pt}\selectfont Abubakar Khan Lodhi
+
+        \vspace{4pt}
+
+        \normalsize
+        \mbox{Lahore}%
+        \kern 4pt\AND\kern 4pt%
+        \mbox{\hrefWithoutArrow{mailto:a.blodhi000@gmail.com}{a.blodhi000@gmail.com}}%
+        \kern 4pt\AND\kern 4pt%
+        \mbox{\hrefWithoutArrow{tel:+923461000454}{+923461000454} / \hrefWithoutArrow{tel:+923190240415}{+923190240415}}%
+        \kern 4pt\AND\kern 4pt%
+        \mbox{\hrefWithoutArrow{https://www.linkedin.com/in/abubakar-lodhi}{www.linkedin.com/in/abubakar-lodhi}}%
+
+        \mbox{\hrefWithoutArrow{https://github.com/AbubakarLodhi}{https://github.com/AbubakarLodhi}}%
+        \kern 4pt\AND\kern 4pt%
+        \mbox{\hrefWithoutArrow{https://abubakar-s-portfolio.vercel.app}{https://abubakar-s-portfolio.vercel.app}}%
+    \end{header}
+
+    \vspace{-0.05cm}
+
+    \section{Summary}
+
+    \begin{onecolentry}
+        Software Engineer and Full Stack Developer experienced in building scalable web applications using Laravel, PHP, React.js, Next.js, and TypeScript. Skilled in frontend and backend development, REST API integration, responsive application design, debugging, performance optimization, and deployment. Hands-on experience developing AI-powered applications, chatbots, automation workflows, and ML/DL models, with a strong focus on building reliable, maintainable, and user-focused software solutions.
+    \end{onecolentry}
+
+    \section{Experience}
+
+    \begin{twocolentry}{April 2026 -- July 2026}
+        \textbf{Full Stack Web Developer Intern, WeRQA}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Developed and maintained full-stack software applications using Laravel, PHP, React.js, and Next.js, contributing across frontend, backend, API, and database layers.
+            \item Designed and implemented responsive, scalable, and maintainable application features, integrating frontend components with backend services, REST APIs, and databases.
+            \item Implemented new features, debugged and resolved functional and system-level issues, and optimized application performance to improve reliability, maintainability, and user experience.
+        \end{highlights}
+    \end{onecolentry}
+
+    \vspace{0.08cm}
+    \begin{twocolentry}{July 2026 -- Present}
+        \textbf{Software Engineer | Full Stack Developer, WeRQA}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Develop and maintain full-stack software applications using Laravel, PHP, React.js, and Next.js, contributing across frontend, backend, API, and database layers.
+            \item Design and implement responsive, reusable, and maintainable application components while integrating frontend systems with backend services and REST APIs.
+            \item Debug and resolve application and production issues, optimize performance, and improve system reliability while delivering features based on project requirements.
+            \item Contribute throughout the software development lifecycle, including development, testing, debugging, deployment, and maintenance of reliable and scalable applications.
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{Projects}
+
+    \begin{twocolentry}{
+        \href{https://github.com/AbubakarLodhi/Fast-Consultants-}{GitHub}
+    }
+        \textbf{Fast Consultants --- Study Abroad Consultancy Platform}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built a full-stack consultancy platform with a Laravel 13 REST API, React 19/Vite web app, and Expo mobile client, covering the student journey from enquiry to visa processing.
+            \item Implemented role-based access control with Spatie Permission across student, department staff, and admin portals, including automated handoffs for documents, universities, finance, and interviews.
+            \item Developed workflows for lead approval, document review, university sharing, payment verification, and visa appointment tracking.
+            \item Integrated OpenAI for lead classification, WhatsApp Cloud API for outreach, and Jitsi Meet for scheduled video interviews and reminders.
+            \item Deployed the API on Railway, web app on Vercel, PostgreSQL and file storage on Supabase, and mobile builds through Expo EAS.
+            \item \textbf{Stack Used:} PHP, Laravel 13, React 19, PostgreSQL, Supabase, Expo, Spatie Permission, OpenAI API, WhatsApp Cloud API, Jitsi Meet
+        \end{highlights}
+    \end{onecolentry}
+
+    \vspace{0.18cm}
+    \begin{twocolentry}{
+        \href{https://github.com/AbubakarLodhi/CRM}{GitHub}
+    }
+        \textbf{CRM}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built and deployed a full-stack CRM/POS using Laravel 12, Filament, and MySQL with merchant/staff panels, authentication, invoicing, reporting, and demo accounts.
+            \item Resolved production login and session issues and improved deployment reliability on live hosting.
+            \item Designed reusable application components and integrated frontend, backend, and database functionality for a maintainable business workflow.
+            \item \textbf{Stack Used:} PHP, JavaScript, SQL, HTML, CSS | Laravel, Filament, Livewire, MySQL, Tailwind CSS, Vite
+        \end{highlights}
+    \end{onecolentry}
+
+    \vspace{0.18cm}
+    \begin{twocolentry}{
+        \href{https://github.com/AbubakarLodhi}{GitHub}
+    }
+        \textbf{Prism --- AI Creative Studio}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built a full-stack AI creative studio using Next.js and TypeScript for image, video, and prompt generation, with project workspaces, authentication, and an AI co-pilot chatbot.
+            \item Designed the application around reusable components and AI-powered workflows for generating and managing creative content.
+            \item \textbf{Stack Used:} TypeScript, Next.js, React, Tailwind CSS
+        \end{highlights}
+    \end{onecolentry}
+
+    \vspace{0.18cm}
+    \begin{twocolentry}{
+        \href{https://github.com/AbubakarLodhi}{GitHub}
+    }
+        \textbf{App Lens}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built an automated web QA and testing tool that detects UI issues, broken links, console errors, and accessibility problems across websites.
+            \item Automated test-case generation, screenshot and recording capture, and report generation to streamline website quality assurance workflows.
+            \item Built the system with React, Node.js, and Puppeteer, with Electron support for full-site automation without browser CORS limitations.
+            \item \textbf{Stack Used:} Vite, React, TypeScript, Express, Node.js, Electron, Puppeteer
+        \end{highlights}
+    \end{onecolentry}
+
+    \vspace{0.18cm}
+    \begin{twocolentry}{
+        \href{https://werqa.com}{werqa.com}
+    }
+        \textbf{WeRQA --- Company Website}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built the complete WeRQA company website using Next.js App Router, React, and TypeScript, showcasing QA services, industry-specific insights, client projects, blogs, careers, and team profiles.
+            \item Created interactive interfaces with Tailwind CSS and Framer Motion, integrating a Three.js hero animation and Lucide icons.
+            \item Implemented backend functionality through Next.js API routes in the Node runtime and Supabase PostgreSQL and Storage for jobs, applications, blogs, and team data, with local JSON fallbacks for development.
+            \item \textbf{Stack Used:} Next.js 16, React 19, TypeScript, Tailwind CSS 4, Framer Motion, Three.js, Lucide, Node.js, Supabase (PostgreSQL, Storage)
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{Education}
+
+    \begin{twocolentry}{2022 -- 2026}
+        \textbf{University of Management and Technology, BS in Computer Science}
+    \end{twocolentry}
+
+    \vspace{0.05cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{Coursework:} Programming Fundamental, Object Oriented Programming, Data Structure Algorithm, Database, Operating System, Artificial Intelligence, Deep Learning, Machine Learning
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{Technologies}
+
+    \begin{onecolentry}
+        \textbf{Languages:} C{+}{+}, Python, JavaScript, TypeScript, PHP, SQL, HTML, CSS\\
+        \textbf{Frontend:} React.js, Next.js, Vite, Tailwind CSS, Framer Motion, GSAP, Three.js\\
+        \textbf{Backend \& APIs:} Node.js, Express.js, Laravel, Django, Django REST Framework, Livewire\\
+        \textbf{Databases:} PostgreSQL, MySQL\\
+        \textbf{AI \& Automation:} AI-Assisted Development, Chatbots, Machine Learning, Deep Learning, YOLO, OpenCV, MediaPipe, Puppeteer\\
+        \textbf{AI Tools:} GitHub Copilot, Cursor, Claude\\
+        \textbf{Deployment:} Git, GitHub, Vercel, cPanel
+    \end{onecolentry}
+
+\end{document}

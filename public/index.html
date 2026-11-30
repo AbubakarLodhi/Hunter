@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hunter</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9' shape-rendering='crispEdges'%3E%3Cpath fill='%23d97757' d='M2 0h10v3h2v2h-2v2H2V5H0V3h2z'/%3E%3Cpath fill='%23d97757' d='M3 7h1v2H3zM5 7h1v2H5zM8 7h1v2H8zM10 7h1v2h-1z'/%3E%3Cpath fill='%23111' d='M4 1h1v1H4zM9 1h1v1H9z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="logo" href="#/search">
+        <span class="logo-mark" id="logoMark"></span>
+        <span class="logo-text"><b>Hunter</b><small>Job agent</small></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#/search" data-route="search"><i data-icon="search"></i><span>Find jobs</span></a>
+        <a href="#/tracker" data-route="tracker"><i data-icon="board"></i><span>Applications</span><em id="navTracker"></em></a>
+        <a href="#/cvs" data-route="cvs"><i data-icon="file"></i><span>Tailored CVs</span><em id="navCvs"></em></a>
+        <a href="#/settings" data-route="settings"><i data-icon="sliders"></i><span>Settings</span></a>
+      </nav>
+
+      <div class="system" id="system"></div>
+    </aside>
+
+    <main class="main">
+      <section class="view" id="view-search"></section>
+      <section class="view" id="view-tracker" hidden></section>
+      <section class="view" id="view-cvs" hidden></section>
+      <section class="view" id="view-settings" hidden></section>
+    </main>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" id="modalCard" role="dialog" aria-modal="true"></div>
+  </div>
+  <div class="toasts" id="toasts"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
